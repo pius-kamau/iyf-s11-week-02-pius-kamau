@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Model Practice - Pius Kamau</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .box-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .my-box {
+            background-color: #e2e8f0;
+            padding: 30px;
+            border: 2px dashed #0891b2;
+            margin: 15px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .my-box .blue-content {
+            background-color: #0891b2;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .my-box .info-text {
+            text-align: center;
+            font-size: 14px;
+            color: #475569;
+            margin-top: 8px;
+        }
+
+        .broken-box {
+            width: 300px;
+            padding: 20px;
+            background-color: #fef3c7;
+            margin: 15px 0;
+        }
+
+        .fixed-box {
+            width: 300px;
+            padding: 20px;
+            background-color: #d1fae5;
+            margin: 15px 0;
+            box-sizing: border-box;
+        }
+
+        .card-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .my-card {
+            width: 300px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .my-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .my-card .card-text {
+            padding: 20px;
+        }
+
+        .my-card h3 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .my-card p {
+            margin-bottom: 15px;
+            color: #475569;
+            font-size: 15px;
+        }
+
+        .my-card .btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        .tip-box {
+            background-color: #fef3c7;
+            padding: 15px 20px;
+            border-radius: 4px;
+            border-left: 4px solid #f59e0b;
+            margin: 20px 0;
+        }
+
+        .tip-box.green {
+            background-color: #d1fae5;
+            border-left-color: #10b981;
+        }
+
+        .tip-box ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        .tip-box ul li {
+            margin-bottom: 5px;
+        }
+
+        code {
+            background-color: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+
+        pre {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .box-side-by-side {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .box-side-by-side > div {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .section-space {
+            margin: 40px 0;
+        }
+
+        .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .ref-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .ref-item h4 {
+            color: #0891b2;
+        }
+
+        .ref-item p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Pius<span>Kamau</span></div>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <h1 style="margin-top: 30px;">Box Model Practice</h1>
+            <p>
+                Understanding the CSS Box Model: <strong>Content</strong>, 
+                <strong>Padding</strong>, <strong>Border</strong>, and <strong>Margin</strong>.
+            </p>
+
+            <section class="section-space">
+                <h2>Exercise 1: Box Model Visualization</h2>
+                <p>Each box shows the different parts of the CSS box model.</p>
+
+                <div class="box-row">
+                    <div class="my-box">
+                        <div class="blue-content">Content Area</div>
+                        <div class="info-text">Padding: 30px · Border: 2px dashed</div>
+                        <div class="info-text">Margin: 15px (space between boxes)</div>
+                    </div>
+
+                    <div class="my-box" style="background-color: #dbeafe; border-color: #3b82f6;">
+                        <div class="blue-content" style="background-color: #3b82f6;">Content Area</div>
+                        <div class="info-text">Padding: 30px · Border: 2px dashed</div>
+                        <div class="info-text">Margin: 15px (space between boxes)</div>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <strong>Key Takeaway:</strong>
+                    <ul>
+                        <li><strong>Content</strong> The actual content (text, images, etc.)</li>
+                        <li><strong>Padding</strong> Space inside the border, around the content</li>
+                        <li><strong>Border</strong> The edge of the box</li>
+                        <li><strong>Margin</strong> Space outside the border, between boxes</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section-space">
+                <h2>Exercise 2: Debug the Layout</h2>
+                <p>
+                    Both boxes are set to <code>width: 300px</code>. 
+                    Why is one wider than the other?
+                </p>
+
+                <div class="box-side-by-side">
+                    <div>
+                        <h3>Broken Box (340px wide)</h3>
+                        <div class="broken-box">
+                            <p><strong>Width: 300px</strong></p>
+                            <p>Padding: 20px (adds to width)</p>
+                            <p>
+                                Total width: 300px + 40px = 
+                                <strong style="color: #ef4444;">340px</strong>
+                            </p>
+                        </div>
+                        <p style="font-size: 14px; color: #ef4444;">
+                            This box is wider than expected
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3>Fixed Box (300px wide)</h3>
+                        <div class="fixed-box">
+                            <p><strong>Width: 300px</strong></p>
+                            <p>Padding: 20px (stays inside)</p>
+                            <p>
+                                Total width: <strong style="color: #10b981;">300px</strong>
+                            </p>
+                            <p><code>box-sizing: border-box;</code></p>
+                        </div>
+                        <p style="font-size: 14px; color: #10b981;">
+                            This box is the correct width
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tip-box green">
+                    <strong>The Fix:</strong>
+                    <p>
+                        Add <code>box-sizing: border-box;</code> to include padding 
+                        and border in the total width.
+                    </p>
+                    <pre>
+.fixed-box {
+    width: 300px;
+    padding: 20px;
+    box-sizing: border-box;
+}</pre>
+                    <p style="margin-top: 10px;">
+                        <strong>Remember:</strong> Always use 
+                        <code>box-sizing: border-box</code> in your reset styles
+                    </p>
+                </div>
+            </section>
+
+            <section class="section-space">
+                <h2>Exercise 3: Card Component</h2>
+                <p>A reusable card with exact spacing requirements.</p>
+
+                <div class="card-row">
+                    <div class="my-card">
+                        <img 
+                            src="https://placeholder.co/400x180/0891b2/FFFFFF?text=Card+Image" 
+                            alt="Card placeholder image" 
+                        />
+                        <div class="card-text">
+                            <h3>Card Title</h3>
+                            <p>
+                                This is a description of the card. It has proper 
+                                padding, border, and spacing.
+                            </p>
+                            <button class="btn btn-primary">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="my-card">
+                        <img 
+                            src="https://placeholder.co/400x180/2DD4BF/FFFFFF?text=Another+Card" 
+                            alt="Another card placeholder" 
+                        />
+                        <div class="card-text">
+                            <h3>Another Card</h3>
+                            <p>
+                                Cards are great for displaying content in a clean, 
+                                organized way.
+                            </p>
+                            <button class="btn btn-secondary">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="my-card">
+                        <img 
+                            src="https://placeholder.co/400x180/8B5CF6/FFFFFF?text=Third+Card" 
+                            alt="Third card placeholder" 
+                        />
+                        <div class="card-text">
+                            <h3>Third Card</h3>
+                            <p>
+                                This shows how cards can be reused with different 
+                                content and styles.
+                            </p>
+                            <button class="btn btn-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <strong>Card Specifications:</strong>
+                    <ul>
+                        <li>
+                            Width: <strong>300px</strong> total 
+                            (using <code>box-sizing: border-box</code>)
+                        </li>
+                        <li>
+                            Padding: <strong>20px</strong> inside the card
+                        </li>
+                        <li>
+                            Border: <strong>1px solid gray</strong>
+                        </li>
+                        <li>
+                            Image at top (<strong>full width</strong>)
+                        </li>
+                        <li>
+                            Title with <strong>15px</strong> margin-bottom
+                        </li>
+                        <li>
+                            Button at <strong>bottom</strong> of the card
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section-space" style="margin-bottom: 40px;">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-item">
+                        <h4>Content</h4>
+                        <p>The actual stuff inside the box (text, images, etc.)</p>
+                    </div>
+                    <div class="ref-item">
+                        <h4>Padding</h4>
+                        <p>Space between content and border (inside the box)</p>
+                    </div>
+                    <div class="ref-item">
+                        <h4>Border</h4>
+                        <p>The edge of the box (can be solid, dashed, etc.)</p>
+                    </div>
+                    <div class="ref-item">
+                        <h4>Margin</h4>
+                        <p>Space outside the border (between boxes)</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Pius Kamau</h4>
+                    <p style="color: #94A3B8; font-size: 14px;">
+                        Backend Software Engineer<br />
+                        CEO at Pitech Technologies
+                    </p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com/pius-kamau" target="_blank">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/pius-mwangi-023228382" target="_blank">LinkedIn</a></li>
+                        <li><a href="mailto:pitechtechnologies@gmail.com">Email</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Location</h4>
+                    <ul>
+                        <li>Nairobi, Kenya</li>
+                        <li>EAT (UTC+3)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pius Kamau | Pitech Technologies</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('nav ul');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            const expanded = navMenu.classList.contains('open');
+            menuToggle.setAttribute('aria-expanded', expanded);
+        });
+    </script>
+
+</body>
+</html>

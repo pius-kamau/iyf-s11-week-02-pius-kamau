@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pius Kamau - Backend Software Engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">Pius<span>Kamau</span></div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav>
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <p class="tagline">Backend Software Engineer</p>
+          <h1>Pius <span>Kamau</span></h1>
+          <p>
+            Building scalable, secure, and production-ready backend systems. CEO
+            at <strong>Pitech Technologies</strong>.
+          </p>
+          <a href="about.html" class="btn btn-primary">Learn More</a>
+          <a href="projects.html" class="btn btn-secondary">View Projects</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/fef.jpeg"
+            alt="Pius Kamau - Backend Software Engineer"
+          />
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container">
+        <section class="mt-3">
+          <div class="section-title">
+            <h2>What I Build</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h3>Backend Systems</h3>
+              <ul>
+                <li>RESTful APIs</li>
+                <li>Microservices</li>
+                <li>Real-time Systems</li>
+              </ul>
+            </div>
+            <div class="skill-category">
+              <h3>Databases</h3>
+              <ul>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Redis</li>
+              </ul>
+            </div>
+            <div class="skill-category">
+              <h3>DevOps</h3>
+              <ul>
+                <li>Docker</li>
+                <li>Git &amp; GitHub</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-3">
+          <h2>Interests &amp; Passions</h2>
+          <ul>
+            <li>System Design &amp; Clean Architecture</li>
+            <li>Open Source Contributions</li>
+            <li>Mentoring Junior Developers</li>
+          </ul>
+        </section>
+
+        <section class="mt-3">
+          <h2>Favorite Development Resources</h2>
+          <ul>
+            <li>
+              <a href="https://developer.mozilla.org" target="_blank">
+                MDN Web Docs
+              </a>
+              — My go-to for web documentation
+            </li>
+            <li>
+              <a href="https://nodejs.org" target="_blank">
+                Node.js Official Docs
+              </a>
+              — Backend reference
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank"> GitHub </a>
+              — Version control &amp; collaboration
+            </li>
+          </ul>
+        </section>
+
+        <section class="mt-3 mb-2">
+          <h2>Let's Connect</h2>
+          <p>
+            Email me at
+            <a href="mailto:pitechtechnologies@gmail.com">
+              pitechtechnologies@gmail.com
+            </a>
+          </p>
+          <a href="contact.html" class="btn btn-primary">Send a Message</a>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Pius Kamau</h4>
+            <p style="color: var(--color-muted); font-size: var(--font-sm)">
+              Backend Software Engineer<br />
+              CEO at Pitech Technologies
+            </p>
+          </div>
+          <div>
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li>
+                <a href="https://github.com/pius-kamau" target="_blank"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/pius-mwangi-023228382"
+                  target="_blank"
+                  >LinkedIn</a
+                >
+              </li>
+              <li><a href="mailto:pitechtechnologies@gmail.com">Email</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Location</h4>
+            <ul>
+              <li>Nairobi, Kenya</li>
+              <li>EAT (UTC+3)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Pius Kamau | Pitech Technologies</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navMenu = document.querySelector("nav ul");
+
+      menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("open");
+        const expanded = navMenu.classList.contains("open");
+        menuToggle.setAttribute("aria-expanded", expanded);
+      });
+    </script>
+  </body>
+</html>
